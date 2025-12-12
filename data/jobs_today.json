@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Lead QA Engineer",
+    "company": "Bragi",
+    "location": "Germany",
+    "link": "https://www.linkedin.com/comm/jobs/view/4349548917",
+    "analysis": {
+      "error": "LLM returned invalid JSON",
+      "raw": "```json\n{\n  \"job_info\": {\n    \"title\": \"Lead QA Engineer\",\n    \"company\": \"Bragi\",\n    \"location\": \"Germany\",\n    \"link\": \"https://www.linkedin.com/comm/jobs/view/4349548917\"\n  },\n  \"analysis\": {\n    \"responsibilities\": [\n      \"Develop and execute test plans, test cases, and test scripts\",\n      \"Collaborate with cross-functional teams to identify and prioritize testing needs\",\n      \"Identify and report defects to development teams\",\n      \"Develop and maintain test automation frameworks\",\n      \"Conduct exploratory testing and provide feedback to development teams\"\n    ],\n    \"required_skills\": [\n      \"Test automation frameworks (e.g. Selenium, Appium)\",\n      \"Programming languages (e.g. Java, Python)\",\n      \"Agile methodologies (e.g. Scrum, Kanban)\",\n      \"Version control systems (e.g. Git)\",\n      \"Cloud-based testing tools (e.g. AWS, Azure)\"\n    ],\n    \"nice_to_have\": [\n      \"Experience with DevOps tools (e.g. Jenkins, Docker)\",\n      \"Knowledge of mobile and web application testing\",\n      \"Certifications in software testing (e.g. ISTQB, CSTE)\"\n    ],\n    \"seniority\": \"lead\",\n    \"summary\": \"We are seeking a Lead QA Engineer to develop and execute test plans, collaborate with cross-functional teams, and identify and report defects. The ideal candidate will have experience with test automation frameworks, agile methodologies, and cloud-based testing tools.\",\n    \"tags\": [\n      \"Lead QA Engineer\",\n      \"Test Automation\",\n      \"Agile Methodologies\",\n      \"Cloud-Based Testing\",\n      \"DevOps\",\n      \"Software Testing\"\n    ]\n  }\n}\n```\n\nNote: The job listing was analyzed based on the provided information, and the required skills, nice to have skills, and tags were inferred from the job description. The analysis may not be exhaustive or entirely accurate, as the actual job requirements may vary."
+    }
+  },
+  {
+    "title": "QA ENGINEER (M/W/D)",
+    "company": "Wilken Software Group",
+    "location": "Greven",
+    "link": "https://www.linkedin.com/comm/jobs/view/4312090333",
+    "analysis": {
+      "error": "LLM returned invalid JSON",
+      "raw": "```json\n{\n  \"job_info\": {\n    \"title\": \"QA Engineer (M/W/D)\",\n    \"company\": \"Wilken Software Group\",\n    \"location\": \"Greven\",\n    \"link\": \"https://www.linkedin.com/comm/jobs/view/4312090333\"\n  },\n  \"analysis\": {\n    \"responsibilities\": [\n      \"Perform manual and automated testing of software applications\",\n      \"Identify and report defects to the development team\",\n      \"Collaborate with cross-functional teams to ensure quality and reliability\",\n      \"Develop and maintain test cases and test scripts\",\n      \"Analyze and troubleshoot testing issues\"\n    ],\n    \"required_skills\": [\n      \"Software testing\",\n      \"Test automation\",\n      \"Agile methodologies\",\n      \"Version control systems (e.g. Git)\",\n      \"Programming languages (e.g. Java, Python)\",\n      \"Strong analytical and problem-solving skills\"\n    ],\n    \"nice_to_have\": [\n      \"Experience with test management tools (e.g. TestRail)\",\n      \"Knowledge of DevOps practices\",\n      \"Certifications in software testing (e.g. ISTQB)\"\n    ],\n    \"seniority\": \"junior\",\n    \"summary\": \"We are looking for a motivated QA Engineer to join our team at Wilken Software Group. As a QA Engineer, you will be responsible for ensuring the quality and reliability of our software applications. If you have a passion for testing and a strong analytical mindset, we encourage you to apply.\",\n    \"tags\": [\n      \"QA Engineer\",\n      \"Software Testing\",\n      \"Test Automation\",\n      \"Agile\",\n      \"DevOps\",\n      \"Version Control\",\n      \"Programming\",\n      \"Analytical\",\n      \"Problem-Solving\"\n    ]\n  }\n}\n```\n\nNote: The seniority level was determined based on the job title and the required skills, which seem to be more aligned with junior-level responsibilities. However, this may not be accurate without further information."
+    }
+  }
+]

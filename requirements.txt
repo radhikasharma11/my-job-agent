@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+requests
+beautifulsoup4
+groq
+imaplib2
+json
+imapclient
